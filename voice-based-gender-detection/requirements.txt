@@ -1,0 +1,8 @@
+pydub
+librosa
+tensorflow
+scikit-learn
+pandas 
+numpy==1.24
+streamlit-audiorec
+

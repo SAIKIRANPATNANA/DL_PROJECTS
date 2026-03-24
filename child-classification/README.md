@@ -1,0 +1,2 @@
+# ChildClassificationProject-NullClassInternshipTask
+ A DEEP DIVE INTO YOLOV8 THROUGH CHILD CLASSIFICATION PROJECT.

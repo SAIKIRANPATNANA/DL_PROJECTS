@@ -1,0 +1,2 @@
+# PedestrianDetectionProject-NullClassInternshipTask
+A DEEP DIVE INTO YOLOV8 THROUGH PEDESTRIAN DETECTION PROJECT.
